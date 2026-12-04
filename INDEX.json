@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr25l-long-horizon-memory-rsi-2026-12-02",
+  "seal": "OMEGA-000001657",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T22:04:30Z",
+  "sealed_merkle_root": "76790d6cec7bc528daafc6fbf97304cfd5c538cb88045a7dba0246bf651b9fba",
+  "root_matches": true,
+  "study_verdict": "LONG_HORIZON_PERSISTENCE_PARTIAL"
+ }
+]

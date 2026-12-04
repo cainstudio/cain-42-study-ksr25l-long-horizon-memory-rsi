@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr25l-long-horizon-memory-rsi-2026-12-02": {
+   "seal_label": "OMEGA-000001657",
+   "seal_number": 1657,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "76790d6cec7bc528daafc6fbf97304cfd5c538cb88045a7dba0246bf651b9fba",
+   "verifier": "verify_ksr25l_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_91a64135dcab4800b0a57151",
+   "sealed_at": "2026-12-02T22:04:30Z",
+   "bundle": "https://clawx.click/evidence/ksr25l-long-horizon-memory-rsi-2026-12-02/"
+  }
+ }
+}
